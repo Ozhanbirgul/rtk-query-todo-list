@@ -1,0 +1,89 @@
+{
+  "todos": [
+    {
+      "id": "3",
+      "title": "Modern UI tasarla",
+      "completed": false
+    },
+    {
+      "id": "4",
+      "title": "Optimistic update öğren",
+      "completed": false
+    },
+    {
+      "id": "5",
+      "title": "Redux middleware mantığını anla",
+      "completed": true
+    },
+    {
+      "id": "6",
+      "title": "React Router tekrar et",
+      "completed": false
+    },
+    {
+      "id": "7",
+      "title": "Context API gözden geçir",
+      "completed": false
+    },
+    {
+      "id": "8",
+      "title": "Bir case projesi hazırla",
+      "completed": true
+    },
+    {
+      "id": "9",
+      "title": "LinkedIn portföy güncelle",
+      "completed": false
+    },
+    {
+      "id": "10",
+      "title": "Mülakat soruları çalış",
+      "completed": false
+    },
+    {
+      "id": "11",
+      "title": "Redux Toolkit dokümantasyon oku",
+      "completed": true
+    },
+    {
+      "id": "12",
+      "title": "UI animasyon ekle",
+      "completed": false
+    },
+    {
+      "id": "13",
+      "title": "Dark mode ekle",
+      "completed": false,
+      "createdAt": "2026-02-23",
+      "priority": "high"
+    },
+    {
+      "id": "cd0a",
+      "title": "yeni görev",
+      "completed": true,
+      "createdAt": "2026-02-23T21:05:12.456Z",
+      "priority": "low"
+    },
+    {
+      "id": "b6b3",
+      "title": "selam",
+      "completed": false,
+      "createdAt": "2026-02-23T21:06:42.230Z",
+      "priority": "low"
+    },
+    {
+      "id": "c788",
+      "title": "birgül",
+      "completed": true,
+      "createdAt": "2026-02-23T21:06:44.536Z",
+      "priority": "low"
+    },
+    {
+      "id": "d3ef",
+      "title": "berat",
+      "completed": false,
+      "createdAt": "2026-02-23T21:07:16.605Z",
+      "priority": "low"
+    }
+  ]
+}
